@@ -1,3 +1,5 @@
 target/
 _build/
+*.txt
+pkg.generated.mbti
 *.lock
