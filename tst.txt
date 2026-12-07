@@ -1,4 +1,4 @@
-﻿moon : 2026-12-07T09:03:51.515321Z  INFO run_test:run_test_impl: moon::cli::test:391: starting moon test command update
+﻿moon : 2026-12-07T09:08:14.446333Z  INFO run_test:run_test_impl: moon::cli::test:391: starting moon test command update
 =false build_only=false package_filters=0 path_filters=0
 所在位置 行:15 字符: 1417
 + ... p"; $env:Path += ";$HOME\.moon\bin"; moon test 2>&1 > tst.txt; Get-Co ...
@@ -6,139 +6,275 @@
     + CategoryInfo          : NotSpecified: (2026-12-07T09:0... path_filters=0:String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
-2026-12-07T09:03:51.516772Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:sync_
+2026-12-07T09:08:14.448646Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:sync_
 module_dependencies: moonbuild::prepare:102: Starting dependency sync for source directory: C:\Users\久急桶6\Documents\Tra
 e-CN\temp_20261123_02\moonbit-regexp
-2026-12-07T09:03:51.518898Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:sync_
+2026-12-07T09:08:14.452120Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:sync_
 module_dependencies: moonbuild::prepare:116: Module dependency resolution completed successfully
-2026-12-07T09:03:51.518977Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:disco
+2026-12-07T09:08:14.452187Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:disco
 ver_synced_project:discover_for_build: moonbuild_rupes_recta::discover:67: Starting package discovery across all module
 s
-2026-12-07T09:03:51.555213Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:disco
+2026-12-07T09:08:14.503320Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:disco
 ver_synced_project:discover_for_build: moonbuild_rupes_recta::discover:138: Package discovery completed packages=134 mo
 dules=2
-2026-12-07T09:03:51.555500Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
+2026-12-07T09:08:14.503830Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
 ::cli::test:983: starting rupes-recta test run run_mode=Test update=false build_only=false
-2026-12-07T09:03:51.560676Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
+2026-12-07T09:08:14.513280Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
 ::cli::build_flags:200: Final backend configuration: Wasm { use_wat: false, wasi_link: true, new_allocator: false, coll
 ect_ref_cycle: false, separate_compilation: false }
-2026-12-07T09:03:51.560707Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
+2026-12-07T09:08:14.513342Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
 build::compile::config:97: is_core: false
-2026-12-07T09:03:51.560722Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
+2026-12-07T09:08:14.513371Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
 build::compile::session:141: User intent calculated: [Test(PackageId(1v1))]
-2026-12-07T09:03:51.560735Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
+2026-12-07T09:08:14.513393Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
 build::compile::session:170: Skipping prebuild configuration: no applicable scripts
-2026-12-07T09:03:51.560741Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
+2026-12-07T09:08:14.513404Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
 build::compile::session:174: Expanding user intents to requested artifacts
-2026-12-07T09:03:51.560753Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
+2026-12-07T09:08:14.513426Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
 build::compile::session:177: Begin lowering to build graph
-2026-12-07T09:03:51.560763Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:compi
+2026-12-07T09:08:14.513444Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:compi
 le: moonbuild::compile:62: Building compilation plan for 6 requested artifacts
-2026-12-07T09:03:51.561062Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:compi
+2026-12-07T09:08:14.513951Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:compi
 le: moonbuild::compile:77: Build plan created successfully
-2026-12-07T09:03:51.563712Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:compi
+2026-12-07T09:08:14.519593Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:compi
 le: moonbuild::compile:104: Execution plan lowering completed successfully
-2026-12-07T09:03:51.563750Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
+2026-12-07T09:08:14.519667Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
 build::compile::session:214: Build planning completed successfully
-2026-12-07T09:03:51.566382Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:db.op
+2026-12-07T09:08:14.524693Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:db.op
 en:db.open_existing: n2::db:296: opening existing database path=\\?\C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\mo
 onbit-regexp\_build\.moon_db path=\\?\C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\_build\.moon_db
-2026-12-07T09:03:51.566544Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:db.op
+2026-12-07T09:08:14.525031Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:db.op
 en:db.open_existing: n2::db:315: database loaded successfully path=\\?\C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02
 \moonbit-regexp\_build\.moon_db path=\\?\C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\_build\.moon_d
 b
-2026-12-07T09:03:51.566657Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+2026-12-07T09:08:14.525369Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
 run:work.run_with_logger: n2::work:746: starting build execution parallelism=32 total_pending=7 parallelism=32 failures
 _left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain
 =false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.569871Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+2026-12-07T09:08:14.529994Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+run:work.run_with_logger: n2::work:785: build up to date, skipping buildid=BuildId(5) parallelism=32 failures_left=Some
+(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dir
+ty_on_output=true logger_present=false
+2026-12-07T09:08:14.530228Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+run:work.run_with_logger: n2::work:785: build up to date, skipping buildid=BuildId(3) parallelism=32 failures_left=Some
+(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dir
+ty_on_output=true logger_present=false
+2026-12-07T09:08:14.530378Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+run:work.run_with_logger: n2::work:785: build up to date, skipping buildid=BuildId(4) parallelism=32 failures_left=Some
+(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dir
+ty_on_output=true logger_present=false
+2026-12-07T09:08:14.533442Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+run:work.run_with_logger: n2::work:785: build up to date, skipping buildid=BuildId(2) parallelism=32 failures_left=Some
+(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dir
+ty_on_output=true logger_present=false
+2026-12-07T09:08:14.533469Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
 run:work.run_with_logger: n2::work:774: executing build buildid=BuildId(1) location=jiujitong/moonbit-regexp@BlackboxTe
 st@GenerateTestInfo:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=
 32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.570174Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+2026-12-07T09:08:14.534041Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
 run:work.run_with_logger: n2::task:341: starting task tid=0 buildid=BuildId(1) parallelism=32 failures_left=Some(10) ad
 opt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_o
 utput=true logger_present=false
-2026-12-07T09:03:51.570197Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::work:774: executing build buildid=BuildId(5) location=jiujitong/moonbit-regexp@Source@Bui
-ldCore:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_l
-eft=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.570430Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::task:341: starting task tid=1 buildid=BuildId(5) parallelism=32 failures_left=Some(10) ad
-opt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_o
-utput=true logger_present=false
-2026-12-07T09:03:51.570446Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::work:774: executing build buildid=BuildId(3) location=jiujitong/moonbit-regexp@InlineTest
-@GenerateTestInfo:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32
- failures_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.570658Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::task:341: starting task tid=2 buildid=BuildId(3) parallelism=32 failures_left=Some(10) ad
-opt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_o
-utput=true logger_present=false
-2026-12-07T09:03:51.751805Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::work:858: build succeeded buildid=BuildId(3) location=jiujitong/moonbit-regexp@InlineTest
-@GenerateTestInfo:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32
- failures_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.752284Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::work:774: executing build buildid=BuildId(4) location=jiujitong/moonbit-regexp@InlineTest
-@BuildCore:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failur
-es_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.752542Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::task:341: starting task tid=2 buildid=BuildId(4) parallelism=32 failures_left=Some(10) ad
-opt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_o
-utput=true logger_present=false
-2026-12-07T09:03:51.752566Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+2026-12-07T09:08:14.629527Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
 run:work.run_with_logger: n2::work:858: build succeeded buildid=BuildId(1) location=jiujitong/moonbit-regexp@BlackboxTe
 st@GenerateTestInfo:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=
 32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.760844Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::work:858: build succeeded buildid=BuildId(5) location=jiujitong/moonbit-regexp@Source@Bui
-ldCore:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_l
-eft=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.761292Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+2026-12-07T09:08:14.630189Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
 run:work.run_with_logger: n2::work:774: executing build buildid=BuildId(6) location=jiujitong/moonbit-regexp@BlackboxTe
 st@BuildCore:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 fail
 ures_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.761554Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+2026-12-07T09:08:14.630587Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
 run:work.run_with_logger: n2::task:341: starting task tid=0 buildid=BuildId(6) parallelism=32 failures_left=Some(10) ad
 opt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_o
 utput=true logger_present=false
-2026-12-07T09:03:51.829284Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::work:858: build succeeded buildid=BuildId(4) location=jiujitong/moonbit-regexp@InlineTest
-@BuildCore:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failur
-es_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.831919Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::work:774: executing build buildid=BuildId(2) location=jiujitong/moonbit-regexp@InlineTest
-@LinkCore:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failure
-s_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.832165Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::task:341: starting task tid=1 buildid=BuildId(2) parallelism=32 failures_left=Some(10) ad
-opt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_o
-utput=true logger_present=false
-2026-12-07T09:03:51.832945Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+2026-12-07T09:08:14.759224Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
 run:work.run_with_logger: n2::work:858: build succeeded buildid=BuildId(6) location=jiujitong/moonbit-regexp@BlackboxTe
 st@BuildCore:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 fail
 ures_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.833215Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+2026-12-07T09:08:14.759757Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
 run:work.run_with_logger: n2::work:774: executing build buildid=BuildId(0) location=jiujitong/moonbit-regexp@BlackboxTe
 st@LinkCore:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failu
 res_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:51.833452Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+2026-12-07T09:08:14.760308Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
 run:work.run_with_logger: n2::task:341: starting task tid=0 buildid=BuildId(0) parallelism=32 failures_left=Some(10) ad
 opt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_o
 utput=true logger_present=false
-2026-12-07T09:03:51.975529Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::work:858: build succeeded buildid=BuildId(2) location=jiujitong/moonbit-regexp@InlineTest
-@LinkCore:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failure
-s_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:52.050052Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+2026-12-07T09:08:15.043702Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
 run:work.run_with_logger: n2::work:858: build succeeded buildid=BuildId(0) location=jiujitong/moonbit-regexp@BlackboxTe
 st@LinkCore:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failu
 res_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
-2026-12-07T09:03:52.050275Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
-run:work.run_with_logger: n2::work:871: build execution completed tasks_done=7 tasks_failed=0 success=true parallelism=
+2026-12-07T09:08:15.044112Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr:work.
+run:work.run_with_logger: n2::work:871: build execution completed tasks_done=3 tasks_failed=0 success=true parallelism=
 32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=fa
 lse explain=false dirty_on_output=true logger_present=false
+Warning: [0025]
+   ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:6:9 ]
+   │
+ 6 │   match find(pattern, text) {
+   │         ──┬─  
+   │           ╰─── Warning (test_unqualified_package): `find` is implicitly imported in test. Use `@moonbit-regexp.fin
+d` instead.
+───╯
+Warning: [0025]
+    ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:18:16 ]
+    │
+ 18 │   assert_false(is_match("(a+)+b$", text))
+    │                ────┬───  
+    │                    ╰───── Warning (test_unqualified_package): `is_match` is implicitly imported in test. Use `@mo
+onbit-regexp.is_match` instead.
+────╯
+Warning: [0025]
+    ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:19:16 ]
+    │
+ 19 │   assert_false(is_match("(a*)*b", text))
+    │                ────┬───  
+    │                    ╰───── Warning (test_unqualified_package): `is_match` is implicitly imported in test. Use `@mo
+onbit-regexp.is_match` instead.
+────╯
+Warning: [0025]
+    ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:20:16 ]
+    │
+ 20 │   assert_false(is_match("(a|aa)+b", text))
+    │                ────┬───  
+    │                    ╰───── Warning (test_unqualified_package): `is_match` is implicitly imported in test. Use `@mo
+onbit-regexp.is_match` instead.
+────╯
+Warning: [0025]
+    ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:67:15 ]
+    │
+ 67 │   assert_true(is_match("a||b", "b"))
+    │               ────┬───  
+    │                   ╰───── Warning (test_unqualified_package): `is_match` is implicitly imported in test. Use `@moo
+nbit-regexp.is_match` instead.
+────╯
+Warning: [0025]
+    ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:81:22 ]
+    │
+ 81 │   assert_str_arr_eq2(compile("x*").find_all_str("abx"), ["", "", "x", ""])
+    │                      ───┬───  
+    │                         ╰───── Warning (test_unqualified_package): `compile` is implicitly imported in test. Use 
+`@moonbit-regexp.compile` instead.
+────╯
+Warning: [0025]
+    ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:84:12 ]
+    │
+ 84 │   let ms = find_all("(a*)*", "aab")
+    │            ────┬───  
+    │                ╰───── Warning (test_unqualified_package): `find_all` is implicitly imported in test. Use `@moonbi
+t-regexp.find_all` instead.
+────╯
+Warning: [0025]
+    ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:98:15 ]
+    │
+ 98 │   assert_true(is_match("\\A\\z", ""))
+    │               ────┬───  
+    │                   ╰───── Warning (test_unqualified_package): `is_match` is implicitly imported in test. Use `@moo
+nbit-regexp.is_match` instead.
+────╯
+Warning: [0025]
+    ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:99:16 ]
+    │
+ 99 │   assert_false(is_match("\\A\\z", "x"))
+    │                ────┬───  
+    │                    ╰───── Warning (test_unqualified_package): `is_match` is implicitly imported in test. Use `@mo
+onbit-regexp.is_match` instead.
+────╯
+Warning: [0025]
+     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:106:13 ]
+     │
+ 106 │   assert_eq(replace_all("a*", "baa", "-"), "-b--")
+     │             ─────┬─────  
+     │                  ╰─────── Warning (test_unqualified_package): `replace_all` is implicitly imported in test. Use 
+`@moonbit-regexp.replace_all` instead.
+─────╯
+Warning: [0025]
+     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:107:13 ]
+     │
+ 107 │   assert_eq(replace_all("x*", "ab", "-"), "-a-b-")
+     │             ─────┬─────  
+     │                  ╰─────── Warning (test_unqualified_package): `replace_all` is implicitly imported in test. Use 
+`@moonbit-regexp.replace_all` instead.
+─────╯
+Warning: [0025]
+     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:111:12 ]
+     │
+ 111 │   let re = compile("(\\d+)-(\\d+)")
+     │            ───┬───  
+     │               ╰───── Warning (test_unqualified_package): `compile` is implicitly imported in test. Use `@moonbit
+-regexp.compile` instead.
+─────╯
+Warning: [0025]
+     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:118:22 ]
+     │
+ 118 │   assert_str_arr_eq2(split("[,;]", "a,b;c"), ["a", "b", "c"])
+     │                      ──┬──  
+     │                        ╰──── Warning (test_unqualified_package): `split` is implicitly imported in test. Use `@m
+oonbit-regexp.split` instead.
+─────╯
+Warning: [0025]
+     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:119:22 ]
+     │
+ 119 │   assert_str_arr_eq2(split("\\s*,\\s*", "a , b,c"), ["a", "b", "c"])
+     │                      ──┬──  
+     │                        ╰──── Warning (test_unqualified_package): `split` is implicitly imported in test. Use `@m
+oonbit-regexp.split` instead.
+─────╯
+Warning: [0025]
+     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:125:12 ]
+     │
+ 125 │   let re = compile("a*")
+     │            ───┬───  
+     │               ╰───── Warning (test_unqualified_package): `compile` is implicitly imported in test. Use `@moonbit
+-regexp.compile` instead.
+─────╯
+Warning: [0025]
+     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:139:12 ]
+     │
+ 139 │   let re = compile("\\d+")
+     │            ───┬───  
+     │               ╰───── Warning (test_unqualified_package): `compile` is implicitly imported in test. Use `@moonbit
+-regexp.compile` instead.
+─────╯
+Warning: [0025]
+     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:152:15 ]
+     │
+ 152 │   assert_true(is_match("你好", "x你好y"))
+     │               ────┬───  
+     │                   ╰───── Warning (test_unqualified_package): `is_match` is implicitly imported in test. Use `@mo
+onbit-regexp.is_match` instead.
+─────╯
+Warning: [0025]
+     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:159:12 ]
+     │
+ 159 │   let re = compile("\\w+@\\w+\\.com")
+     │            ───┬───  
+     │               ╰───── Warning (test_unqualified_package): `compile` is implicitly imported in test. Use `@moonbit
+-regexp.compile` instead.
+─────╯
+Warning: [0025]
+     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:166:12 ]
+     │
+ 166 │   let re = compile("\\d+")
+     │            ───┬───  
+     │               ╰───── Warning (test_unqualified_package): `compile` is implicitly imported in test. Use `@moonbit
+-regexp.compile` instead.
+─────╯
+Warning: [0025]
+     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:180:12 ]
+     │
+ 180 │   let re = compile("(?P<a>\\d)-(?<b>\\w)-([xyz])")
+     │            ───┬───  
+     │               ╰───── Warning (test_unqualified_package): `compile` is implicitly imported in test. Use `@moonbit
+-regexp.compile` instead.
+─────╯
+Warning: [0025]
+     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_more_test.mbt:188:9 ]
+     │
+ 188 │   match find("(\\w+)!(\\w+)", "hi hey!ho bye") {
+     │         ──┬─  
+     │           ╰─── Warning (test_unqualified_package): `find` is implicitly imported in test. Use `@moonbit-regexp.f
+ind` instead.
+─────╯
 Warning: [0025]
     ╭─[ C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\regexp_test.mbt:10:9 ]
     │
@@ -635,9 +771,9 @@ Warning: [0025]
      │              ╰─────── Warning (test_unqualified_package): `try_compile` is implicitly imported in test. Use `@mo
 onbit-regexp.try_compile` instead.
 ─────╯
-2026-12-07T09:03:52.091651Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
+2026-12-07T09:08:15.132682Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
 ::run::runtest:866: launching test executable package=jiujitong/moonbit-regexp executable=\\?\C:\Users\久急桶6\Documents\T
 rae-CN\temp_20261123_02\moonbit-regexp\_build\wasm\debug\test\moonbit-regexp.blackbox_test.wasm
-2026-12-07T09:03:52.208756Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
-::run::runtest:253: test run completed total=70 passed=70
-Total tests: 70, passed: 70, failed: 0.
+2026-12-07T09:08:15.242924Z  INFO run_test:run_test_impl:run_test_internal:run_test_or_bench_internal:run_test_rr: moon
+::run::runtest:253: test run completed total=91 passed=91
+Total tests: 91, passed: 91, failed: 0.
