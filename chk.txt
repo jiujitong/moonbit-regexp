@@ -1,0 +1,87 @@
+﻿moon : 2026-12-07T07:46:16.015532Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:sync_module_d
+ependencies: moonbuild::prepare:102: Starting dependency sync for source directory: C:\Users\久急桶6\Documents\Trae-CN\tem
+p_20261123_02\moonbit-regexp
+所在位置 行:15 字符: 1775
++ ... "; $env:Path += ";$HOME\.moon\bin"; moon check 2>&1 > chk.txt; Get-Co ...
++                                         ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-07T07:4...\moonbit-regexp:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-07T07:46:16.018733Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:sync_module_dependen
+cies: moonbuild::prepare:116: Module dependency resolution completed successfully
+2026-12-07T07:46:16.018792Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:discover_synced_proj
+ect:discover_for_build: moonbuild_rupes_recta::discover:67: Starting package discovery across all modules
+2026-12-07T07:46:16.071443Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:discover_synced_proj
+ect:discover_for_build: moonbuild_rupes_recta::discover:138: Package discovery completed packages=134 modules=2
+2026-12-07T07:46:16.081227Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr: moon::cli::build_fl
+ags:200: Final backend configuration: Wasm { use_wat: false, wasi_link: true, new_allocator: false, collect_ref_cycle: 
+false, separate_compilation: false }
+2026-12-07T07:46:16.081298Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr: moonbuild::compile:
+:config:97: is_core: false
+2026-12-07T07:46:16.081347Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr: moonbuild::compile:
+:session:141: User intent calculated: [Check(PackageId(1v1)), Info(PackageId(1v1))]
+2026-12-07T07:46:16.081370Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr: moonbuild::compile:
+:session:170: Skipping prebuild configuration: no applicable scripts
+2026-12-07T07:46:16.081380Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr: moonbuild::compile:
+:session:174: Expanding user intents to requested artifacts
+2026-12-07T07:46:16.081400Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr: moonbuild::compile:
+:session:177: Begin lowering to build graph
+2026-12-07T07:46:16.081418Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:compile: moonbuild::
+compile:62: Building compilation plan for 3 requested artifacts
+2026-12-07T07:46:16.081564Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:compile: moonbuild::
+compile:77: Build plan created successfully
+2026-12-07T07:46:16.084472Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:compile: moonbuild::
+compile:104: Execution plan lowering completed successfully
+2026-12-07T07:46:16.084541Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr: moonbuild::compile:
+:session:214: Build planning completed successfully
+2026-12-07T07:46:16.090061Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:db.ope
+n:db.open_existing: n2::db:296: opening existing database path=\\?\C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moo
+nbit-regexp\_build\.moon_db path=\\?\C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\_build\.moon_db
+2026-12-07T07:46:16.090567Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:db.ope
+n:db.open_existing: n2::db:315: database loaded successfully path=\\?\C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\
+moonbit-regexp\_build\.moon_db path=\\?\C:\Users\久急桶6\Documents\Trae-CN\temp_20261123_02\moonbit-regexp\_build\.moon_db
+2026-12-07T07:46:16.091542Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:work.r
+un:work.run_with_logger: n2::work:746: starting build execution parallelism=32 total_pending=3 parallelism=32 failures_
+left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=
+false dirty_on_output=true logger_present=false
+2026-12-07T07:46:16.095598Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:work.r
+un:work.run_with_logger: n2::work:774: executing build buildid=BuildId(0) location=jiujitong/moonbit-regexp@Source@Chec
+k:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_left=S
+ome(10) adopt=false explain=false dirty_on_output=true logger_present=false
+2026-12-07T07:46:16.096153Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:work.r
+un:work.run_with_logger: n2::task:341: starting task tid=0 buildid=BuildId(0) parallelism=32 failures_left=Some(10) ado
+pt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_ou
+tput=true logger_present=false
+2026-12-07T07:46:16.232488Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:work.r
+un:work.run_with_logger: n2::work:858: build succeeded buildid=BuildId(0) location=jiujitong/moonbit-regexp@Source@Chec
+k:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_left=S
+ome(10) adopt=false explain=false dirty_on_output=true logger_present=false
+2026-12-07T07:46:16.233406Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:work.r
+un:work.run_with_logger: n2::work:774: executing build buildid=BuildId(2) location=jiujitong/moonbit-regexp@Source@Gene
+rateMbti:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures
+_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
+2026-12-07T07:46:16.233823Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:work.r
+un:work.run_with_logger: n2::task:341: starting task tid=0 buildid=BuildId(2) parallelism=32 failures_left=Some(10) ado
+pt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_ou
+tput=true logger_present=false
+2026-12-07T07:46:16.233864Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:work.r
+un:work.run_with_logger: n2::work:774: executing build buildid=BuildId(1) location=jiujitong/moonbit-regexp@BlackboxTes
+t@Check:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_
+left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
+2026-12-07T07:46:16.234392Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:work.r
+un:work.run_with_logger: n2::task:341: starting task tid=1 buildid=BuildId(1) parallelism=32 failures_left=Some(10) ado
+pt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_ou
+tput=true logger_present=false
+2026-12-07T07:46:16.545361Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:work.r
+un:work.run_with_logger: n2::work:858: build succeeded buildid=BuildId(1) location=jiujitong/moonbit-regexp@BlackboxTes
+t@Check:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_
+left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
+2026-12-07T07:46:16.996645Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:work.r
+un:work.run_with_logger: n2::work:858: build succeeded buildid=BuildId(2) location=jiujitong/moonbit-regexp@Source@Gene
+rateMbti:0 parallelism=32 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures
+_left=Some(10) adopt=false explain=false dirty_on_output=true logger_present=false
+2026-12-07T07:46:16.996961Z  INFO run_check:run_check_normal_internal:run_check_normal_internal_rr:execute_build:work.r
+un:work.run_with_logger: n2::work:871: build execution completed tasks_done=3 tasks_failed=0 success=true parallelism=3
+2 failures_left=Some(10) adopt=false explain=false dirty_on_output=true parallelism=32 failures_left=Some(10) adopt=fal
+se explain=false dirty_on_output=true logger_present=false
+Finished. moon: ran 3 tasks, now up to date
