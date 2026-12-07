@@ -16,6 +16,10 @@ jobs:
         run: |
           export PATH="$HOME/.moon/bin:$PATH"
           moon check
+      - name: Build
+        run: |
+          export PATH="$HOME/.moon/bin:$PATH"
+          moon build
       - name: Run test suite
         run: |
           export PATH="$HOME/.moon/bin:$PATH"
