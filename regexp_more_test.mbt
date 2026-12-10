@@ -20,6 +20,20 @@ test "nested quantifier no catastrophic backtracking" {
   assert_false(is_match("(a|aa)+b", text))
 }
 
+test "linearity at scale: 100K a's, recursion-safe" {
+  // Scaled-up variant of the case above. 100K input with a recursive
+  // backtracker overflows the wasm call stack (observed with ecosystem
+  // alternatives; see README comparison and the regex-bench repo).
+  // The Pike VM has no recursion over input length, so it just finishes.
+  let text : String = String::repeat("a", 100000)
+  let re = compile("(a+)+b")
+  assert_false(re.is_match(text))
+  // second pattern shape over the same 100K input: inner loop with
+  // alternation, again no match and again instant
+  let re2 = compile("(?:aa|a)*z")
+  assert_false(re2.is_match(text))
+}
+
 test "nested quantifier still matches when it should" {
   assert_eq(t2_find("(a+)+b", "xxaaabyy"), "aaab")
   assert_eq(t2_find("(a|aa)+b", "aab"), "aab")

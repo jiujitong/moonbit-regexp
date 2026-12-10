@@ -144,6 +144,28 @@ $ moon check
    - `find` 的位置用 `match_at` 锚定复验，结果一致
    - `quote_meta(s)` 编译后必须字面匹配 `s` 本身
 
+## 与生态现有方案的对比
+
+mooncakes 上已有正则相关包（申报前核对结果，2026-12-10）：
+
+| 包 | 定位 | 执行模型 |
+|---|---|---|
+| [moonbitstack/moonregex](https://mooncakes.io/docs/moonbitstack/moonregex/moonregex) | Python `re` / mrab-regex 全功能移植：多方言（Python/ECMA-262）、Unicode 属性、模糊匹配、POSIX 标志 | 递归回溯（`exec.Matcher::run`） |
+| moonrockz/regex | 带 deterministic work limits 的运行时正则 | 受限执行 |
+| hackwaly/regex | 最小实现，11 个月未更新 | 未知 |
+| **jiujitong/moonbit-regexp** | **线性时间安全内核：Pike VM，无回溯无递归** | Thompson NFA 模拟 |
+
+**为什么"已有 moonregex"还要做这个**：两者不是竞争关系，是互补定位。moonregex 追求功能全面（兼容 Python re 生态，方便从 Python 迁移代码）；本项目追求**执行安全上界**——用栈深度与输入长度无关的模拟器，把"恶意/意外输入拖垮宿主"这类问题从根上排除。
+
+独立验证数据（复现步骤见 [regex-bench](https://github.com/jiujitong/regex-bench)）：模式 `(a+)+b` 对 `a` 重复串：
+
+| 引擎 | 3K 输入 | 100K 输入 |
+|---|---|---|
+| moonbit-regexp | ✅ 瞬间完成 | ✅ 瞬间完成（测试 `linearity at scale`） |
+| moonregex 0.2.2 | ❌ **wasm 栈溢出崩溃**（递归回溯爆栈） | — |
+
+栈溢出不是"慢"，是崩溃——在 wasm/嵌入式宿主里等价于服务不可用。这正是线性引擎存在的理由：**文本处理的上界必须由输入长度决定，而不是由模式形态决定**。仓库测试 `linearity at scale: 100K a's` 是本数据的可复现版本。
+
 ## 技术路线
 
 ```
